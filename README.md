@@ -48,10 +48,10 @@ Le programme n'est pas signé : Windows SmartScreen peut afficher un avertisseme
 Photos de démonstration issues d’[Unsplash](https://unsplash.com), sous [licence Unsplash](https://unsplash.com/license) ;
 les auteurs sont cités dans [readme/demos/CREDITS.md](readme/demos/CREDITS.md).
 
-## Fichiers d'impression 3D
+## Fichiers 3D
 
-- Une source peut inclure les fichiers `.stl` et `.3mf` : ils apparaissent dans la grille avec leur aperçu,
-  l'image du projet ou, à défaut, le dessin de l'objet.
+- Une source peut inclure les fichiers `.stl`, `.3mf` et `.glb` : ils apparaissent dans la grille avec leur aperçu,
+  l'image du projet ou, à défaut, le dessin de l'objet ; pour un `.glb`, le rendu de sa scène.
 - Un filtre « 3D » les isole, et la visionneuse les montre en grand. Ils restent hors impression.
 - En option, PicaLite fournit aussi leurs vignettes à l'Explorateur Windows, y compris pour un `.3mf` sans image.
 
@@ -60,7 +60,16 @@ les auteurs sont cités dans [readme/demos/CREDITS.md](readme/demos/CREDITS.md).
   <img src="readme/demos/05-fichiers-3d-light.gif" alt="Démonstration : des fichiers .stl et .3mf avec leur aperçu dans la grille, isolés par le filtre 3D, ouverts en grand dans la visionneuse, puis affichés avec leur vignette dans l’Explorateur Windows" width="960">
 </picture>
 
-Modèles de démonstration conçus pour ce projet, dessinés par le moteur d'aperçu 3D de PicaLite.
+Les fichiers `.glb` s'ouvrent en 3D dans la visionneuse, animés : choix de l'animation, pause et reprise,
+rotation autour du modèle à la souris, zoom et retour à la vue initiale.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme/demos/06-glb-animes-dark.gif">
+  <img src="readme/demos/06-glb-animes-light.gif" alt="Démonstration : un robot .glb ouvert depuis la grille, animé dans la visionneuse, l’animation changée dans la liste, mise en pause puis reprise, tourné à la souris, zoomé, puis remis à la vue initiale" width="960">
+</picture>
+
+Modèles d'impression conçus pour ce projet, dessinés par le moteur d'aperçu 3D de PicaLite ;
+compagnons animés `.glb` issus du projet Terminal-Control, du même auteur.
 
 ## Modules optionnels
 
